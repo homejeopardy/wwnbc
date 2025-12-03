@@ -1,0 +1,49 @@
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+text-align: center;
+}
+header {
+background: #00b5d9;
+padding: 20px 0;
+}
+nav {
+display: flex;
+justify-content: center;
+gap: 40px;
+font-size: 32px;
+font-weight: bold;
+}
+nav a {
+text-decoration: none;
+color: black;
+}
+.logo {
+margin-right: auto;
+margin-left: 40px;
+}
+.center {
+padding: 100px 20px;
+}
+.button {
+background: #00b5d9;
+padding: 20px 40px;
+display: inline-block;
+margin-top: 20px;
+border-radius: 20px;
+font-size: 32px;
+text-decoration: none;
+color: black;
+font-weight: bold;
+}
+.episodes-grid {
+display: flex;
+justify-content: center;
+gap: 80px;
+padding: 80px 20px;
+}
+.episode-card {
+width: 400px;
+}
+</style>
